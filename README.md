@@ -24,6 +24,12 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://www.nexusmods.com/gta5enhanced/mods/2131">
+    <img src="https://img.shields.io/badge/Download-Nexus%20Mods-DA8E35?style=for-the-badge&logo=nexusmods&logoColor=white" alt="Download on Nexus Mods">
+  </a>
+</p>
+
 ---
 
 ## Overview
@@ -148,7 +154,7 @@ Script Hook V is not required by the plugin itself.
 
 1. Close Grand Theft Auto V.
 2. Back up your save files.
-3. Download the compiled plugin from its Nexus Mods distribution page.
+3. Download the compiled plugin from [Nexus Mods](https://www.nexusmods.com/gta5enhanced/mods/2131).
 4. Extract GTAV.AutoGoldMedals.asi and GTAV.AutoGoldMedals.ini.
 5. Copy both files into the game installation directory beside the
    corresponding GTA V executable.
@@ -369,7 +375,7 @@ technical documentation, version tracking and automated verification.
 
 Compiled plugin downloads are distributed through Nexus Mods.
 
-The official Nexus Mods download link will be added upon publication.
+**Official download:** [Nexus Mods - Auto Gold Medals](https://www.nexusmods.com/gta5enhanced/mods/2131)
 
 ## Uninstallation
 
@@ -413,6 +419,7 @@ See [LICENSE](LICENSE) for details.
 
 Third-party trademarks, artwork and game-derived material are not
 relicensed under the project's GPL-3.0 License.
+
 
 ---
 
