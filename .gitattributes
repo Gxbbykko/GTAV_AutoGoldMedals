@@ -1,0 +1,26 @@
+# Primary implementation
+*.cpp linguist-language=C++
+*.h linguist-language=C++
+*.hpp linguist-language=C++
+
+# Verification utilities
+*.py linguist-language=Python
+
+# Documentation and project configuration
+*.md linguist-documentation
+*.vcxproj linguist-detectable=false
+*.vcxproj.filters linguist-detectable=false
+*.slnx linguist-detectable=false
+*.ini linguist-detectable=false
+.github/** linguist-detectable=false
+assets/** linguist-detectable=false
+
+# Line-ending normalization
+* text=auto
+*.cpp text eol=lf
+*.h text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.png binary
+*.jpg binary
