@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/Version-3.7.1-B59436?style=flat-square" alt="Version">
   <img src="https://img.shields.io/badge/Language-C%2B%2B23-00599C?style=flat-square&logo=cplusplus" alt="C++23">
   <img src="https://img.shields.io/badge/Architecture-x64-555F70?style=flat-square" alt="x64">
-  <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT License">
+  <img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square" alt="GPL-3.0 License">
   <img src="https://img.shields.io/badge/Mode-Story%20Mode%20Only-darkred?style=flat-square" alt="Story Mode Only">
 </p>
 
@@ -401,12 +401,18 @@ with or endorsed by Rockstar Games or Take-Two Interactive.
 
 ## License
 
-The project's original source code is provided under the MIT License.
+Copyright (c) 2026 Gxbbykko.
+
+The project's original source code is licensed under the
+GNU General Public License, version 3 only (GPL-3.0-only).
+
+You may use, modify and redistribute this software under the
+terms and conditions of the GNU GPLv3.
 
 See [LICENSE](LICENSE) for details.
 
 Third-party trademarks, artwork and game-derived material are not
-relicensed under the project's MIT License.
+relicensed under the project's GPL-3.0 License.
 
 ---
 
