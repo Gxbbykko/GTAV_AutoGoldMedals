@@ -1,0 +1,64 @@
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.VC.VC.opendb
+
+# Build directories
+x64/
+Win32/
+Debug/
+Release/
+obj/
+bin/
+GTAV.Aut.0246cccf/
+
+# Compiled binaries and libraries
+*.asi
+*.dll
+*.exe
+*.lib
+*.obj
+*.exp
+*.res
+*.pch
+*.ipch
+
+# Debug information
+*.pdb
+*.idb
+*.iobj
+*.ipdb
+*.ilk
+*.tlog
+*.lastbuildstate
+
+# Runtime diagnostics
+*.log
+*.dmp
+
+# Python
+__pycache__/
+*.pyc
+bytecode-tests
+
+# Private research and game assets
+Documentation.md
+notebook.md
+*.ysc
+*.rpf
+*.bin
+Captures*/
+
+# Distribution archives
+*.zip
+*.7z
+*.rar
+*.zip.*
+
+# Photoshop working files
+*.psd
+*.psb

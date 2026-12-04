@@ -1,0 +1,91 @@
+name: Source Verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cpp-verification:
+    name: C++23 Bytecode Tests
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Compile portable tests
+        run: |
+          g++ -std=c++23 -Wall -Wextra -Wpedantic \
+            -I. \
+            Bytecode.cpp \
+            BytecodeTests.cpp \
+            GTAVLegacy/LegacyProfile.cpp \
+            GTAVLegacy/LegacyBytecode.cpp \
+            -o bytecode-tests
+
+      - name: Execute tests
+        run: ./bytecode-tests
+
+  python-verification:
+    name: Python Bytecode Verification
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Verify normalization policies
+        run: python3 VerifyBytecode.py
+
+  windows-build:
+    name: MSVC Release x64
+    runs-on: windows-2025-vs2026
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Locate MSBuild and compile
+        shell: pwsh
+        run: |
+          $vswhere = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe"
+
+          $msbuild = & $vswhere -latest -products '*' `
+            -requires Microsoft.Component.MSBuild `
+            -find 'MSBuild\**\Bin\MSBuild.exe' |
+            Select-Object -First 1
+
+          if (-not $msbuild) {
+            throw 'MSBuild not found.'
+          }
+
+          & $msbuild GTAV.AutoGoldMedals.vcxproj `
+            /m /t:Rebuild `
+            /p:Configuration=Release `
+            /p:Platform=x64
+
+          if ($LASTEXITCODE -ne 0) {
+            throw 'MSVC compilation failed.'
+          }
+
+      - name: Verify build outputs
+        shell: pwsh
+        run: |
+          $files = @(
+            'x64\Release\GTAV.AutoGoldMedals.asi'
+            'x64\Release\GTAV.AutoGoldMedals.ini'
+          )
+
+          foreach ($file in $files) {
+            if (-not (Test-Path $file)) {
+              throw "Missing build output: $file"
+            }
+
+            Get-FileHash $file -Algorithm SHA256
+          }

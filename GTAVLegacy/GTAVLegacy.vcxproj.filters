@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="include"><UniqueIdentifier>{B830B96C-5049-491B-848C-F43B50FBEFC8}</UniqueIdentifier></Filter>
+    <Filter Include="src"><UniqueIdentifier>{9BB7DF67-0EF1-484C-932C-B1978D7832EC}</UniqueIdentifier></Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="LegacyProfile.h"><Filter>include</Filter></ClInclude>
+    <ClInclude Include="LegacyBytecode.h"><Filter>include</Filter></ClInclude>
+    <ClCompile Include="LegacyProfile.cpp"><Filter>src</Filter></ClCompile>
+    <ClCompile Include="LegacyBytecode.cpp"><Filter>src</Filter></ClCompile>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GTAV.AutoGoldMedals.vcxproj" Id="0246cccf-82db-4b21-9fe0-e30455554678" />
+  <Project Path="GTAVLegacy/GTAVLegacy.vcxproj" Id="8d2e554b-9578-44cb-a0b0-03bea2139db7" />
+</Solution>
